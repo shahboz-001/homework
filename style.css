@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(149, 37, 37);
+}
+h1{
+    background-color: aqua;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    margin: 30px;
+}
+.bop{
+    background-color: antiquewhite;
+}
+.mop{
+    background-color: white; width: 350px; height: auto;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px;
+}
+h2{
+    font-weight: 900;
+}
+div{
+    font-family: sans-serif;
+}
+p{
+    color: rgb(114, 114, 114);
+}
+h4{
+    color: white;
+    background-color: black; width: 100px;
+    margin:auto;
+    margin-bottom: 15px;
+    font-weight: 300;
+    padding: 10px;
+    border-radius: 15px;
+}
